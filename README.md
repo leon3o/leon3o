@@ -3,7 +3,11 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+
+* **Front-End Development:** Enjoy building responsive, clean, and interactive user interfaces for web and mobile applications.
+* **3D Modeling:** Love creating 3D assets, scenes, and animations as a space for visual and creative experimentation.
+* **Software Engineering:** Learning how to design application architecture, development workflows, and structured, maintainable code.
+* **Data Science:** Exploring data processing, analysis, and data-driven approaches to uncover insights and support decision-making.
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
